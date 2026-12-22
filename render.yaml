@@ -1,6 +1,11 @@
-# Render Blueprint: free-tier Python web service for the FastAPI backend.
-# Create a free PostgreSQL database separately (Render Postgres, Neon or
-# Supabase) and set DATABASE_URL in the service environment.
+# Render Blueprint: free-tier Python web service + free PostgreSQL.
+# Frontend (Next.js) deploys separately on Vercel free tier.
+databases:
+  - name: prowider-db
+    plan: free
+    databaseName: prowider
+    user: prowider
+
 services:
   - type: web
     name: prowider-backend
@@ -12,7 +17,9 @@ services:
     healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: prowider-db
+          property: connectionString
       - key: WEBHOOK_SECRET
         generateValue: true
       - key: TEST_TOOLS_TOKEN
