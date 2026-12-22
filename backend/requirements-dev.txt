@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.0,<9.0
+httpx>=0.27,<1.0
+# Test harness only: provides a real local PostgreSQL for tests/dev.
+# The application itself always requires a PostgreSQL DATABASE_URL.
+pgserver>=0.1,<1.0
