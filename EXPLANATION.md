@@ -2,9 +2,9 @@
 
 **Candidate:** Satyam
 **Project:** Mini Lead Distribution System (Prowider)
-**Live demo URL:** _TO BE FILLED AFTER DEPLOYMENT_
-**GitHub repository:** _TO BE FILLED AFTER PUSH_
-**Test-tools token:** _TO BE SHARED SEPARATELY — enter it on the /test-tools page_
+**Live demo URL:** https://prowider-frontend-31ll.onrender.com
+**GitHub repository:** https://github.com/SATYAMYADAV435/prowider-lead-distribution
+**Test-tools token:** `prowider-test-ec9bdd77` — enter it on the /test-tools page
 
 ## 1. Setup instructions
 

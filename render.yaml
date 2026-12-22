@@ -1,4 +1,5 @@
-# Render Blueprint: free-tier Python web service. PostgreSQL is external (Neon free tier) via DATABASE_URL.
+# Render Blueprint: free-tier Python web service for the FastAPI backend.
+# Database: external free PostgreSQL (Neon) via DATABASE_URL env var.
 # Frontend (Next.js) deploys separately on Vercel free tier.
 services:
   - type: web

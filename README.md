@@ -6,7 +6,7 @@ is automatically distributed to **exactly three eligible providers** using
 mandatory-provider rules, fair persistent rotation, and monthly quotas —
 reliably, even when 20 leads arrive simultaneously.
 
-**Live demo:** _to be added after deployment_
+**Live demo:** https://prowider-frontend-31ll.onrender.com
 **Test-tools token:** _shared separately with the evaluator (never committed)_
 
 ## Stack
