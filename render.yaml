@@ -1,0 +1,23 @@
+# Render Blueprint: free-tier Python web service for the FastAPI backend.
+# Create a free PostgreSQL database separately (Render Postgres, Neon or
+# Supabase) and set DATABASE_URL in the service environment.
+services:
+  - type: web
+    name: prowider-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: TEST_TOOLS_TOKEN
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.3"
